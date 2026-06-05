@@ -1,0 +1,6 @@
+{
+  "name": "TrailPace",
+  "description": "Trail hiking route tracker with elevation gains, smartwatch companion simulations, local offline modes, and Gemini AI weather alerts & speed prediction models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
